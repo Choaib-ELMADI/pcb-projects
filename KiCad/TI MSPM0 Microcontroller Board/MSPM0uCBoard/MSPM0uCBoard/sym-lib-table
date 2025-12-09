@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MSPM0uC_Schematic_Lib")(type "KiCad")(uri "${KIPRJMOD}/MSPM0uC_Schematic_Lib.kicad_sym")(options "")(descr ""))
+)
