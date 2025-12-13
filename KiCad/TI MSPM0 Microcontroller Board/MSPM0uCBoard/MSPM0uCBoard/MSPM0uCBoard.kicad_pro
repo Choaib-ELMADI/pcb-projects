@@ -513,7 +513,7 @@
         "name": "GND",
         "pcb_color": "rgb(84, 84, 84)",
         "priority": 0,
-        "schematic_color": "rgb(0, 0, 0)",
+        "schematic_color": "rgb(84, 84, 84)",
         "track_width": 0.2,
         "via_diameter": 0.6,
         "via_drill": 0.3,
