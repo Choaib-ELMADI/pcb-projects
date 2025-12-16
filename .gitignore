@@ -29,3 +29,6 @@ Project*Outputs*for*
 *.Cam
 
 JLC2KiCadVenv
+
+!MSPM0uCBoard-all-pos.csv
+!MSPM0uCBoard.csv
